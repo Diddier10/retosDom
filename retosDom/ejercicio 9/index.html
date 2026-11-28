@@ -1,0 +1,113 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Perfil en vivo</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="min-h-screen bg-slate-100 flex items-center justify-center p-5">
+
+    <main class="w-full max-w-5xl">
+
+        <header class="text-center mb-10">
+            <p class="text-sm font-semibold text-indigo-600 uppercase tracking-widest">
+                Personaliza tu espacio
+            </p>
+
+            <h1 class="text-3xl md:text-4xl font-bold text-slate-800 mt-2">
+                Crea tu perfil
+            </h1>
+
+            <p class="text-slate-500 mt-3">
+                Completa los campos y observa cómo cambia tu tarjeta.
+            </p>
+        </header>
+
+        <section class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+            <form class="bg-white p-7 rounded-2xl shadow-sm">
+
+                <h2 class="text-xl font-bold text-slate-800 mb-6">
+                    Tus datos
+                </h2>
+
+                <label for="name-input" class="block text-sm font-medium mb-2">
+                    Nombre
+                </label>
+
+                <input
+                    type="text"
+                    id="name-input"
+                    placeholder="Ejemplo: Carlos Pérez"
+                    class="profile-input"
+                >
+
+                <label for="profession-input" class="block text-sm font-medium mt-5 mb-2">
+                    Profesión
+                </label>
+
+                <input
+                    type="text"
+                    id="profession-input"
+                    placeholder="Ejemplo: Desarrollador web"
+                    class="profile-input"
+                >
+
+                <label for="photo-input" class="block text-sm font-medium mt-5 mb-2">
+                    URL de tu fotografía
+                </label>
+
+                <input
+                    type="url"
+                    id="photo-input"
+                    placeholder="https://ejemplo.com/foto.jpg"
+                    class="profile-input"
+                >
+
+                <p class="text-xs text-slate-400 mt-4">
+                    Los cambios se reflejan automáticamente en tu perfil.
+                </p>
+
+            </form>
+            <section class="flex flex-col items-center">
+
+                <p class="text-sm font-semibold text-slate-500 mb-4">
+                    VISTA PREVIA
+                </p>
+
+                <article class="profile-card bg-white rounded-2xl shadow-lg overflow-hidden w-full max-w-sm">
+
+                    <div class="h-28 bg-gradient-to-r from-indigo-500 to-violet-500"></div>
+
+                    <div class="px-7 pb-8 text-center">
+
+                        <img
+                            id="profile-image"
+                            src="https://i.pravatar.cc/300?img=12"
+                            alt="Fotografía de perfil"
+                            class="profile-image"
+                        >
+
+                        <h2 id="profile-name" class="text-2xl font-bold text-slate-800 mt-4">
+                            Tu nombre
+                        </h2>
+
+                        <p id="profile-profession" class="text-indigo-600 mt-2">
+                            Tu profesión
+                        </p>
+
+                        <div class="w-12 h-1 bg-indigo-500 rounded-full mx-auto mt-6"></div>
+
+                        <p class="text-sm text-slate-400 mt-4">
+                            Perfil personal
+                        </p>
+                    </div>
+                </article>
+            </section>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
