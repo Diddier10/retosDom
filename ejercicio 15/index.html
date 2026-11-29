@@ -1,0 +1,115 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestor de tareas</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="min-h-screen bg-slate-100 px-4 py-10 text-slate-800">
+
+    <main class="mx-auto max-w-2xl rounded-2xl bg-white p-6 shadow-xl sm:p-8">
+
+        <header class="mb-8 text-center">
+            <h1 class="mb-2 text-3xl font-bold text-blue-900">
+                Gestor de tareas
+            </h1>
+            <p class="text-sm text-slate-500">
+                Organiza tus actividades y lleva el control de tu progreso.
+            </p>
+        </header>
+
+        <section class="mb-8">
+            <h2 class="mb-4 text-xl font-semibold">Nueva tarea</h2>
+
+            <form id="task-form" class="flex flex-col gap-3">
+
+                <label for="task-input" class="font-medium">
+                    Nombre de la tarea
+                </label>
+
+                <input
+                    type="text"
+                    id="task-input"
+                    placeholder="Ej. Estudiar JavaScript"
+                    class="rounded-lg border border-slate-300 px-4 py-3 outline-none transition focus:border-blue-500 focus:ring-2 focus:ring-blue-200"
+                >
+
+                <label for="priority-input" class="font-medium">
+                    Prioridad
+                </label>
+
+                <select
+                    id="priority-input"
+                    class="rounded-lg border border-slate-300 bg-white px-4 py-3 outline-none focus:border-blue-500 focus:ring-2 focus:ring-blue-200"
+                >
+                    <option value="baja">Baja</option>
+                    <option value="media" selected>Media</option>
+                    <option value="alta">Alta</option>
+                </select>
+
+                <button
+                    type="submit"
+                    class="mt-2 rounded-lg bg-blue-600 px-4 py-3 font-semibold text-white transition hover:bg-blue-700"
+                >
+                    Agregar tarea
+                </button>
+
+            </form>
+
+            <p id="error-message" class="mt-3 text-sm text-red-600"></p>
+        </section>
+
+        <section class="mb-5 flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
+            <h2 class="text-xl font-semibold">Mis tareas</h2>
+
+            <p class="rounded-lg bg-blue-100 px-4 py-2 text-sm text-blue-800">
+                Pendientes:
+                <strong id="pending-count">0</strong>
+            </p>
+        </section>
+
+        <nav class="mb-5 flex flex-wrap gap-2">
+
+            <button
+                class="filter-button active rounded-lg bg-blue-900 px-4 py-2 text-sm font-semibold text-white"
+                data-filter="todas"
+            >
+                Todas
+            </button>
+
+            <button
+                class="filter-button rounded-lg bg-slate-200 px-4 py-2 text-sm font-semibold text-slate-700 hover:bg-slate-300"
+                data-filter="pendientes"
+            >
+                Pendientes
+            </button>
+
+            <button
+                class="filter-button rounded-lg bg-slate-200 px-4 py-2 text-sm font-semibold text-slate-700 hover:bg-slate-300"
+                data-filter="completadas"
+            >
+                Completadas
+            </button>
+
+        </nav>
+
+        <section>
+            <ul id="task-list" class="space-y-3"></ul>
+
+            <p
+                id="empty-message"
+                class="py-8 text-center text-sm text-slate-400"
+            >
+                Todavía no tienes tareas registradas.
+            </p>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
