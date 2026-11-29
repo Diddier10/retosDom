@@ -1,0 +1,131 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora de presupuesto</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="min-h-screen bg-slate-100 flex items-center justify-center p-5">
+
+    <main class="w-full max-w-4xl bg-white rounded-3xl shadow-lg p-7 md:p-9">
+
+        <header class="text-center mb-8">
+            <p class="text-sm font-semibold text-indigo-600 uppercase tracking-widest">
+                Control financiero
+            </p>
+
+            <h1 class="text-3xl font-bold text-slate-800 mt-2">
+                Calculadora de presupuesto
+            </h1>
+
+            <p class="text-slate-500 mt-2">
+                Registra tus gastos y controla tu dinero disponible.
+            </p>
+        </header>
+        <section class="mb-8">
+            <label for="budget-input" class="form-label">
+                Presupuesto inicial
+            </label>
+
+            <input
+                type="number"
+                id="budget-input"
+                placeholder="Ejemplo: 100000"
+                class="form-input"
+            >
+
+            <button
+                id="set-budget-button"
+                class="w-full bg-indigo-600 hover:bg-indigo-700 text-white font-semibold py-3 rounded-xl mt-4 transition"
+            >
+                Establecer presupuesto
+            </button>
+
+            <p id="budget-error" class="error-message"></p>
+        </section>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+
+            <section>
+                <h2 class="text-xl font-bold text-slate-800 mb-5">
+                    Registrar gasto
+                </h2>
+
+                <label for="expense-name" class="form-label">
+                    Nombre del gasto
+                </label>
+
+                <input
+                    type="text"
+                    id="expense-name"
+                    placeholder="Ejemplo: Transporte"
+                    class="form-input"
+                >
+
+                <label for="expense-value" class="form-label">
+                    Valor del gasto
+                </label>
+
+                <input
+                    type="number"
+                    id="expense-value"
+                    placeholder="Ejemplo: 5000"
+                    class="form-input"
+                >
+
+                <button
+                    id="add-expense-button"
+                    class="w-full bg-emerald-600 hover:bg-emerald-700 text-white font-semibold py-3 rounded-xl mt-5 transition"
+                >
+                    Agregar gasto
+                </button>
+
+                <p id="expense-error" class="error-message"></p>
+            </section>
+            <section class="bg-slate-50 rounded-2xl p-5">
+
+                <h2 class="text-xl font-bold text-slate-800 mb-5">
+                    Resumen
+                </h2>
+
+                <div class="summary-item">
+                    <span>Presupuesto inicial</span>
+                    <strong id="initial-budget">$0</strong>
+                </div>
+
+                <div class="summary-item">
+                    <span>Total gastado</span>
+                    <strong id="total-expenses">$0</strong>
+                </div>
+
+                <div class="summary-item">
+                    <span>Dinero restante</span>
+                    <strong id="remaining-budget">$0</strong>
+                </div>
+
+                <p id="budget-status" class="mt-5 text-sm font-semibold text-center"></p>
+
+            </section>
+
+        </div>
+
+        <section class="mt-10">
+            <h2 class="text-xl font-bold text-slate-800 mb-5">
+                Mis gastos
+            </h2>
+
+            <ul id="expense-list" class="expense-list">
+                <li class="empty-message">Todavía no has registrado gastos.</li>
+            </ul>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

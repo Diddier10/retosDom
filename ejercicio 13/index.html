@@ -1,0 +1,98 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galería de imágenes</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="min-h-screen bg-slate-100 flex items-center justify-center p-5">
+
+    <main class="w-full max-w-3xl bg-white rounded-3xl shadow-lg p-6 md:p-9">
+
+        <header class="text-center mb-8">
+
+            <h1 class="text-3xl font-bold text-slate-800 mt-2">
+                Galería de imágenes
+            </h1>
+
+            <p class="text-slate-500 mt-2">
+                Selecciona una miniatura para cambiar la imagen.
+            </p>
+        </header>
+        <figure>
+            <img
+                id="main-image"
+                src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=1000"
+                alt="Paisaje de montaña"
+                class="main-image"
+            >
+
+            <figcaption
+                id="image-title"
+                class="text-center text-xl font-bold text-slate-800 mt-4"
+            >
+                Paisaje de montaña
+            </figcaption>
+        </figure>
+        <section class="thumbnail-gallery mt-8">
+
+            <button
+                type="button"
+                class="thumbnail activa"
+                data-title="Paisaje de montaña"
+                aria-label="Seleccionar paisaje de montaña"
+            >
+                <img
+                    src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=300"
+                    alt="Paisaje de montaña"
+                >
+            </button>
+
+            <button
+                type="button"
+                class="thumbnail"
+                data-title="Lago entre montañas"
+                aria-label="Seleccionar lago entre montañas"
+            >
+                <img
+                    src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?w=300"
+                    alt="Lago entre montañas"
+                >
+            </button>
+
+            <button
+                type="button"
+                class="thumbnail"
+                data-title="Montañas y naturaleza"
+                aria-label="Seleccionar montañas y naturaleza"
+            >
+                <img
+                    src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=300"
+                    alt="Montañas y naturaleza"
+                >
+            </button>
+
+            <button
+                type="button"
+                class="thumbnail"
+                data-title="Bosque natural"
+                aria-label="Seleccionar bosque natural"
+            >
+                <img
+                    src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=300"
+                    alt="Bosque natural"
+                >
+            </button>
+
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
